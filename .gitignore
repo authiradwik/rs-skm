@@ -1,0 +1,11 @@
+# Konfigurasi database
+config/database.php
+# File rahasia
+.env
+.env.*
+# File log
+*.log
+*.tmp
+# File sistem
+.DS_Store
+Thumbs.db
